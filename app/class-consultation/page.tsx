@@ -242,7 +242,7 @@ Suggest next semester classes based on what the student has already taken.
                       gap: 1,
                     }}
                   >
-                    🤖 AI Advisor
+                    AI Advisor
                   </Typography>
 
                   {/* Formatted Response */}
@@ -265,7 +265,7 @@ Suggest next semester classes based on what the student has already taken.
                   }}
                 >
                   <Typography sx={{ color: "#6b7280", fontStyle: "italic" }}>
-                    Thinking... ✨
+                    Thinking... 
                   </Typography>
                 </Paper>
               </Box>
